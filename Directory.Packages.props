@@ -4,7 +4,7 @@
   </PropertyGroup>
   <ItemGroup>
     <!-- ScatGirl.Core -->
-    <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="5.9.0" />
+    <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="5.12.0" />
     <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="10.0.402" />
     <PackageVersion Include="Nerdbank.GitVersioning" Version="3.10.94" />
     <!-- ScatGirl.Cli -->
